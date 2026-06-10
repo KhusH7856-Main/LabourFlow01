@@ -1,0 +1,6 @@
+{
+  "name": "BuildFlow",
+  "description": "Enterprise construction escrow, labor attendance, and spatial simulation studio connecting developers, general contractors, and on-site crews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
